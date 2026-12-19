@@ -1,6 +1,8 @@
 # Friday the 13th: Killer Puzzle – full unlock save (Android)
-![Unlocked chapters](screenshot.jpg)
+
 I really liked this game and finished the main story. It was removed from Google Play a long time ago and in-app purchases don't work anymore, so the extra chapters (like the return to the 80s) can't be bought. I made this save for people who, like me, finished the story and want more.
+
+![Unlocked chapters](screenshot.jpg)
 
 **Unlocked:** all chapters, all weapons, all Jason skins. (If the new chapters don't start the first time, open the chapter select screen instead of hitting play right away. That fixes it for good.)
 
