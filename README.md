@@ -1,5 +1,3 @@
-# f13-killer-puzzle_android-full-unlock-save
-Save file for Friday the 13th: Killer Puzzle (Android) with all chapters, weapons and skins unlocked.
 # Friday the 13th: Killer Puzzle – full unlock save (Android)
 
 I really liked this game and finished the main story. It was removed from Google Play a long time ago and in-app purchases don't work anymore, so the extra chapters (like the return to the 80s) can't be bought. I made this save for people who, like me, finished the story and want more.
