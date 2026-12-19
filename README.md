@@ -8,7 +8,7 @@ I really liked this game and finished the main story. It was removed from Google
 
 ## How to use
 
-Close the game and put the file from this repo into `Android/data/<game folder>/files/`, replacing the old one.
+Close the game and put the file from this repo into `Android/data/com.bluewizard.f13puzzle/files/`, replacing the old one.
 
 On Android 11 and newer you can't open `Android/data` with a regular file manager. What worked for me: Shizuku (started through wireless debugging) plus Material Files. ADB from a computer works too.
 
