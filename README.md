@@ -17,3 +17,8 @@ Tested on game version 19-20, Android 14.
 The save is just JSON compressed with LZMA. I asked Claude to decode it, flip the "locked" flags and pack it back.
 
 There are no game files or APK here, only the save. I'm not affiliated with the developers. Use at your own risk, and if the rights holders ask, I'll take the repo down. Though I'm just a fan :)
+## Credits
+
+Friday the 13th: Killer Puzzle (2018) was made and published by the Canadian indie studio [Blue Wizard Digital](https://bluewizard.com/). Game design by Jason Kapalka, produced by Nate Schmold.
+
+Fun fact: the game still gets a new Daily Kill every day, and [this YouTube channel](https://www.youtube.com/@frostybootyo/videos) posts walkthroughs of them. Worth a look if you love the game.
